@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#F5F4F8F4</color>
+    <color name="app_surface">#144B16</color>
+    <color name="app_primary_text">#124518</color>
+    <color name="app_secondary_text">#718096</color>
+    
+    <color name="app_gradient_start">#307133</color>
+    <color name="app_gradient_end">#5061C3</color>
+    
+    <color name="reminder_legday_bg">#BDC5E6</color>
+    <color name="reminder_hydration_bg">#B8DCBB</color>
+    <color name="reminder_restday_bg">#D7CEAD</color>
+</resources>
